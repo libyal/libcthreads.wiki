@@ -432,7 +432,7 @@ cp AUTHORS COPYING NEWS README $PWD/tmp/usr/share/doc/libcthreads
 
 To create the package (directory):
 ```
-pkgbuild --root $PWD/tmp --identifier com.google.code.p.libcthreads --version <version> --ownership recommended ../libcthreads-<version>.pkg
+pkgbuild --root $PWD/tmp --identifier com.github.libyal.libcthreads --version <version> --ownership recommended ../libcthreads-<version>.pkg
 ```
 
 To create a distributable disk image:
