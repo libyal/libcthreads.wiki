@@ -32,7 +32,7 @@ To retrieve the source from the git repository make sure to install: git, acloca
 
 To download and prepare the source for building run:
 ```
-git clone https://github.com/libyal/libcthreads/
+git clone https://github.com/libyal/libcthreads.git
 cd libcthreads/
 ./synclibs.sh
 ./autogen.sh
